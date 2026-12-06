@@ -1,6 +1,6 @@
 # Helitrime
 
-Helitrime is an offline Android keyboard. It is [HeliBoard](https://github.com/HeliBorg/HeliBoard) with 26-key pinyin and a way to look up a character you cannot type. The package is `helitrime001.keyboard`. This tree tracks HeliBoard `main` at `3e91b4f1` (2026-11-07).
+Helitrime is an offline Android keyboard. It is [HeliBoard](https://github.com/HeliBorg/HeliBoard) with 26-key pinyin and a way to look up a character you cannot type. The package is `helitrime001.keyboard`. This tree tracks HeliBoard `main` at `1063863` (2026-11-15).
 
 The app does not request the internet permission.
 
