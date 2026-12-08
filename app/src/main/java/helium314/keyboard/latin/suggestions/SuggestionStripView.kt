@@ -385,13 +385,16 @@ class SuggestionStripView(context: Context, attrs: AttributeSet?, defStyle: Int)
     }
 
     override fun onInterceptTouchEvent(motionEvent: MotionEvent): Boolean {
-        if (RimeCandidateRow.isRime(suggestedWords)) return false
+        if (RimeCandidateRow.isRime(suggestedWords) || lookupActions != null) return false
         // Detecting sliding up finger to show MoreSuggestionsView.
         return moreSuggestionsView.shouldInterceptTouchEvent(motionEvent)
     }
 
     @SuppressLint("ClickableViewAccessibility")
     override fun onTouchEvent(motionEvent: MotionEvent): Boolean {
+        // Handwriting buttons live in this strip. The more-suggestions detector
+        // eats the tap, so 清, undo, and close never run.
+        if (lookupActions != null) return false
         moreSuggestionsView.touchEvent(motionEvent)
         return true
     }
